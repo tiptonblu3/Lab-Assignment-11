@@ -51,8 +51,8 @@ public class LoginTask : MonoBehaviour
             }
             else
             {
-                loginQueue.Dequeue(); // simulate a player logging in by removing them from the queue
-                Debug.Log($"{newPlayerName} is now inside the game");
+                string player = loginQueue.Dequeue(); // simulate a player logging in by removing them from the queue
+                Debug.Log($"{player} is now inside the game");
             }
             
             yield return new WaitForSeconds(5f); // wait for 5 seconds before logging the current queue
