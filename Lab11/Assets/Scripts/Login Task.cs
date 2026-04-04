@@ -5,7 +5,8 @@ using System.Linq;
 
 public class LoginTask : MonoBehaviour
 {
-    private static string[] firstNames = new string[] // 30 first names
+    // Made by Juan Martinez
+    public static string[] firstNames = new string[] // 30 first names
     {
         "Juan", "Jordoan", "Freddie", "Pringles", "Michael", "Jackson", "Stark", "Thomas", "Engine", "Flores",
         "Nelson", "Jason", "Aaron", "Fabian", "Julian", "Lebron", "Tony", "Jamie", "Peter", "Johnny",

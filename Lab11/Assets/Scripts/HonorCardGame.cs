@@ -28,6 +28,7 @@ public class HonorCardGame : MonoBehaviour
         // Shuffle
         System.Random rng = new System.Random(); // Creates RNG
         deck = deck.OrderBy(a => rng.Next()).ToList(); // Shuffles the deck
+        Debug.Log("Shuffled The Deck."); // lets the user know the deck is shuffled
 
         // Deal cards
         List<string> hand = deck.GetRange(0, 4); // Get the first 4 cards from the deck
